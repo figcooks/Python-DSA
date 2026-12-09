@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0217-contains-duplicate](https://github.com/figcooks/Python-DSA/tree/master/0217-contains-duplicate) |
 | [0912-sort-an-array](https://github.com/figcooks/Python-DSA/tree/master/0912-sort-an-array) |
 | [1929-concatenation-of-array](https://github.com/figcooks/Python-DSA/tree/master/1929-concatenation-of-array) |
+| [2239-find-closest-number-to-zero](https://github.com/figcooks/Python-DSA/tree/master/2239-find-closest-number-to-zero) |
 ## Simulation
 |  |
 | ------- |
