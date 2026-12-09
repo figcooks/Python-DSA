@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0049-group-anagrams](https://github.com/figcooks/Python-DSA/tree/master/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/figcooks/Python-DSA/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/figcooks/Python-DSA/tree/master/0344-reverse-string) |
+| [1768-merge-strings-alternately](https://github.com/figcooks/Python-DSA/tree/master/1768-merge-strings-alternately) |
 ## Trie
 |  |
 | ------- |
@@ -51,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0027-remove-element](https://github.com/figcooks/Python-DSA/tree/master/0027-remove-element) |
 | [0344-reverse-string](https://github.com/figcooks/Python-DSA/tree/master/0344-reverse-string) |
+| [1768-merge-strings-alternately](https://github.com/figcooks/Python-DSA/tree/master/1768-merge-strings-alternately) |
 ## Divide and Conquer
 |  |
 | ------- |
