@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0169-majority-element](https://github.com/figcooks/Python-DSA/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/figcooks/Python-DSA/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/figcooks/Python-DSA/tree/master/0242-valid-anagram) |
+| [0771-jewels-and-stones](https://github.com/figcooks/Python-DSA/tree/master/0771-jewels-and-stones) |
 ## Sorting
 |  |
 | ------- |
@@ -52,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0049-group-anagrams](https://github.com/figcooks/Python-DSA/tree/master/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/figcooks/Python-DSA/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/figcooks/Python-DSA/tree/master/0344-reverse-string) |
+| [0771-jewels-and-stones](https://github.com/figcooks/Python-DSA/tree/master/0771-jewels-and-stones) |
 | [1768-merge-strings-alternately](https://github.com/figcooks/Python-DSA/tree/master/1768-merge-strings-alternately) |
 ## Trie
 |  |
